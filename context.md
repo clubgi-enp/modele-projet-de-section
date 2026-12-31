@@ -1,21 +1,23 @@
-# Pour celui qui reprend
+# Pour ceux qui reprendront le projet
 
-Ce fichier se met à jour au moins une fois par mois et avant chaque jury. Il s'adresse à quelqu'un qui ne connaît personne du groupe.
+Nous tenons ce document pour les prochains groupes. Il raconte ce que le code et les fichiers ne disent pas. Nous le relisons chaque mois et avant chaque jury.
 
-## Décisions prises
+## Nos décisions
 
-À COMPLÉTER : la date, ce qui a été décidé, pourquoi, et ce qui a été écarté.
+Chaque choix important est noté avec sa date et sa raison.
 
-Exemple : 28/12, tableur plutôt que Python pour le nettoyage, parce que trois membres sur quatre débutent. Python écarté pour la première version.
+| Date | Ce que nous avons décidé | Pourquoi |
+|:--|:--|:--|
+| | | |
 
-## Ce qui a raté
+## Ce que nous avons essayé sans succès
 
-À COMPLÉTER : les pistes essayées sans succès, pour que personne ne les refasse.
+Une piste abandonnée mérite d'être racontée : elle évite aux suivants de perdre le même temps.
 
 ## Par où continuer
 
-À COMPLÉTER : les trois prochaines étapes, de la plus simple à la plus ambitieuse.
+Trois prochaines étapes, de la plus simple à la plus ambitieuse.
 
-## Ce qui ne se trouve pas ici
+## Ce qui est rangé ailleurs
 
-À COMPLÉTER : vidéos et gros fichiers dans le Drive du club, matériel et personne qui le garde, comptes utilisés. Jamais de mot de passe.
+Les vidéos et les fichiers lourds sont dans le Drive du club. Leurs liens se notent ici, sans aucun mot de passe.

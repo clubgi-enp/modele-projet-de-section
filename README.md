@@ -1,55 +1,35 @@
 # Nom du projet
 
-À COMPLÉTER : une phrase qui dit à quoi sert le projet et pour qui.
+Commencez par le problème : qui le rencontre, dans quelle situation, avec un exemple vécu. Un visiteur doit s'y reconnaître dès les premières lignes.
 
-- **Groupe :** À COMPLÉTER
-- **Section :** À COMPLÉTER
-- **Tuteur :** À COMPLÉTER
-- **Niveau choisi (débutant, intermédiaire, avancé) :** À COMPLÉTER
+Dites ensuite ce que vous construisez et ce que l'on pourra faire avec.
 
-## Le problème
+Terminez par le nom du groupe, sa section et les dates du projet.
 
-À COMPLÉTER : qui le vit, dans quelle situation, avec un exemple réel.
+## Comment nous travaillons
 
-## Où en est le projet
+Les outils choisis, les données utilisées et ce que le projet ne fait pas.
 
-À COMPLÉTER : ce qui marche aujourd'hui, ce qui ne marche pas encore. À relire chaque samedi.
+## Mise en ligne
 
-## Essayer le projet
+L'adresse du projet s'il est publié, ou le fichier à ouvrir s'il s'utilise sur un ordinateur. Les étapes sont dans le [guide de mise en ligne](https://github.com/clubgi-enp/.github/blob/main/guides/mise-en-ligne.md).
 
-À COMPLÉTER : les étapes, dans l'ordre, pour quelqu'un qui n'a jamais vu le projet. Il doit y arriver en dix minutes. Pour un travail sur tableur, dire quel fichier ouvrir et quoi regarder.
+## L'équipe
 
-## Qui fait quoi
-
-Un prénom ou un pseudo suffit. Un nom complet se publie seulement avec l'accord de la personne.
-
-| Membre | Sa tâche | Pour quand | Où est son travail |
+| Partie du projet | Membre | Pour le | Fichiers |
 |:--|:--|:--|:--|
-| À COMPLÉTER | | | |
 | | | | |
 | | | | |
 | | | | |
+| | | | |
 
-Un membre qui débute envoie son travail au chef de projet ou au tuteur, qui le dépose en écrivant son prénom : « Note sur le hachage, par Awa ».
+Chacun signe avec son prénom ou un pseudo. Les membres qui débutent confient leur travail au chef de projet ou au tuteur, qui le dépose à leur nom.
 
-## Travailler sur le projet
+## Dans ce dépôt
 
-Ce dépôt ne contient que le projet de votre groupe. Copiez son adresse avec le bouton vert **Code**, puis :
+- `recherche` : ce que nous avons lu et compris
+- `travail` : ce que nous fabriquons
+- `livrables` : ce que nous présentons au jury
+- [`context.md`](context.md) : nos décisions et la suite, pour ceux qui reprendront le projet
 
-```bash
-git clone ADRESSE
-```
-
-Avant chaque séance, `git pull` récupère le travail des autres. À la fin, on dépose le sien :
-
-```bash
-git add .
-git commit -m "Ce qui a changé, en une phrase"
-git push
-```
-
-Sans Git, ouvrez le bon dossier dans le navigateur, puis **Add file** et **Upload files**.
-
-## Sources et usage de l'IA
-
-À COMPLÉTER : les livres, sites et cours utilisés, puis la ligne demandée par la charte.
+Pour déposer un travail, avec ou sans Git, tout est dans le [guide des membres](https://github.com/clubgi-enp/.github/blob/main/guides/membres.md).
