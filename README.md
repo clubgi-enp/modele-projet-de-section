@@ -19,6 +19,19 @@
 
 À COMPLÉTER : les étapes, dans l'ordre, pour quelqu'un qui n'a jamais vu le projet. Il doit y arriver en dix minutes. Pour un travail sur tableur, dire quel fichier ouvrir et quoi regarder.
 
+## Qui fait quoi
+
+Un prénom ou un pseudo suffit. Un nom complet se publie seulement avec l'accord de la personne.
+
+| Membre | Sa tâche | Pour quand | Où est son travail |
+|:--|:--|:--|:--|
+| À COMPLÉTER | | | |
+| | | | |
+| | | | |
+| | | | |
+
+Un membre qui débute envoie son travail au chef de projet ou au tuteur, qui le dépose en écrivant son prénom : « Note sur le hachage, par Awa ».
+
 ## Travailler sur le projet
 
 Ce dépôt ne contient que le projet de votre groupe. Copiez son adresse avec le bouton vert **Code**, puis :
@@ -35,11 +48,7 @@ git commit -m "Ce qui a changé, en une phrase"
 git push
 ```
 
-Sans Git, le bouton **Add file** suffit.
-
-## Qui a fait quoi
-
-À COMPLÉTER : prénom ou pseudo, puis la part de chacun. Un nom complet se publie seulement avec l'accord de la personne.
+Sans Git, ouvrez le bon dossier dans le navigateur, puis **Add file** et **Upload files**.
 
 ## Sources et usage de l'IA
 
